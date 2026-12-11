@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: UA Click Counter
+ * Update URI: https://github.com/portallcomua/ua-click-counter
  * Description: Кнопки завантаження з лічильником кліків, збором email та розсилкою per-button.
  * Version: 2.0.0
  * Author: UAServer
@@ -377,3 +378,5 @@ JS;
     }
 }
 new UACC();
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/ua-click-counter', 'ua-click-counter', '2.0.0', 'ua-click-counter.zip', 'UA Click Counter' );
